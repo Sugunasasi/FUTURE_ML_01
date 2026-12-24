@@ -1,5 +1,5 @@
-Sales and Demand Forecasting Using Machine Learning
-
+                                         Sales and Demand Forecasting Using Machine Learning
+                                         
  1. Project Overview
 
 Sales and Demand Forecasting is a machine learning project that analyzes historical sales data to predict future sales. It helps businesses understand sales patterns, identify top-performing product categories and regions, and make better business decisions.
